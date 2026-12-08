@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DocFit</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="logo">D</div>
+      <div>
+        <h1>DocFit</h1>
+        <p>Prepare. Validate. Submit.</p>
+      </div>
+    </header>
+
+    <section class="intro">
+      <h2>Make your image upload-ready.</h2>
+      <p>Set the requirements and check your output.</p>
+    </section>
+
+    <label class="field-label" for="file">Choose an image</label>
+    <input id="file" type="file" accept="image/jpeg,image/png,image/webp">
+
+    <div class="grid">
+      <label>
+        Minimum size (KB)
+        <input id="minKB" type="number" min="0" value="20">
+      </label>
+      <label>
+        Maximum size (KB)
+        <input id="maxKB" type="number" min="1" value="50">
+      </label>
+      <label>
+        Width (px)
+        <input id="width" type="number" min="1" value="600">
+      </label>
+      <label>
+        Height (px)
+        <input id="height" type="number" min="1" value="800">
+      </label>
+    </div>
+
+    <label class="field-label" for="format">Output format</label>
+    <select id="format">
+      <option value="image/jpeg">JPG</option>
+      <option value="image/png">PNG</option>
+      <option value="image/webp">WebP</option>
+    </select>
+
+    <button id="process">Optimize and validate</button>
+
+    <p id="status" role="status">Choose an image to begin.</p>
+
+    <section id="result" hidden>
+      <h3>Output preview</h3>
+      <img id="preview" alt="Optimized image preview">
+      <div id="details"></div>
+      <ul id="checks"></ul>
+      <button id="download" disabled>Download validated image</button>
+    </section>
+
+    <footer>Image processing happens in your browser.</footer>
+  </main>
+</body>
+</html>

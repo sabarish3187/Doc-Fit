@@ -1,0 +1,12 @@
+
+{
+  "manifest_version": 3,
+  "name": "DocFit - Upload Ready",
+  "version": "1.0.0",
+  "description": "Resize, compress and validate document images before uploading.",
+  "permissions": [],
+  "action": {
+    "default_title": "Open DocFit",
+    "default_popup": "popup.html"
+  }
+}
